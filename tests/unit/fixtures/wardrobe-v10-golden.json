@@ -1,0 +1,482 @@
+{
+  "mouse:false:trail-vest": {
+    "hash": "f987988cd54a63244934b77ca15c32ffcdf5deb033592acaa436601181fd3897",
+    "triangles": 3992,
+    "meshes": 5
+  },
+  "mouse:false:festival-jacket": {
+    "hash": "5233ddd9a0b6b6f52865ed3c86584143acb81fa6130dbe64ee5d81039c3e19f6",
+    "triangles": 4204,
+    "meshes": 4
+  },
+  "mouse:false:rain-poncho": {
+    "hash": "d4225a674c693717b5ce37c24dfcf1842eb930d30b91c4ee7de8e33f5b692e46",
+    "triangles": 2220,
+    "meshes": 4
+  },
+  "mouse:false:night-cloak": {
+    "hash": "46b5f9fbc58c82d9aa2fc196cd27e4108ed7bebe9d718fcdfebb6bb94f6c0597",
+    "triangles": 2220,
+    "meshes": 3
+  },
+  "mouse:false:beret": {
+    "hash": "9cd494dee77b84d1a1b397d951e4313f4dc478d957b1729ec5038b9f01175671",
+    "triangles": 2064,
+    "meshes": 4
+  },
+  "mouse:false:safari": {
+    "hash": "e9e929c26ae199161fead5e2517c96c56c049c6cee29c931170880fedf2ff041",
+    "triangles": 2084,
+    "meshes": 4
+  },
+  "mouse:false:knit": {
+    "hash": "51f9c8db0ac5e935b98700ffb9931636b083ef75c8bd315e8053b5f09caf1101",
+    "triangles": 5076,
+    "meshes": 4
+  },
+  "mouse:false:party": {
+    "hash": "b4ac7426e0705ff4414236a1f33ab1294a38d497e3e591d131ddce6fd4260b64",
+    "triangles": 4692,
+    "meshes": 5
+  },
+  "mouse:false:roundpack": {
+    "hash": "3c111a362991cdbe4781ff1cd25ffba5c3cba9c9cdd035a3a8c4c8e1dab21b65",
+    "triangles": 2016,
+    "meshes": 4
+  },
+  "mouse:false:mailbox": {
+    "hash": "472ff74d7c5b0a15d043d44aa40c23141b718caf487e453ae0bf5c92ceb78236",
+    "triangles": 1200,
+    "meshes": 4
+  },
+  "mouse:false:woven": {
+    "hash": "09cab14aa53e8c712f089c8d013f0d477aa6b05f113d04a9fb2cef0d7b3ae1e3",
+    "triangles": 1692,
+    "meshes": 3
+  },
+  "mouse:false:expedition": {
+    "hash": "741ea71e5a8a90c14352bd971a65fdcb8f40dbbf06686ef37ba709b8d222d9ab",
+    "triangles": 2424,
+    "meshes": 5
+  },
+  "mouse:true:trail-vest": {
+    "hash": "bc5bac3f63aa9e3f1c41c3e05e7973759abcca7f25107b8de1fbf4e5ea377095",
+    "triangles": 1272,
+    "meshes": 5
+  },
+  "mouse:true:festival-jacket": {
+    "hash": "a7b5c3977f89236f23cab7bebb39a9095e60837e1c7d2669cddc9b6246ca2ddd",
+    "triangles": 1224,
+    "meshes": 4
+  },
+  "mouse:true:rain-poncho": {
+    "hash": "77e9f592b32a829c4fe971ac4b1ff948d4ca52a978986880ea97fb7c3612fd37",
+    "triangles": 672,
+    "meshes": 4
+  },
+  "mouse:true:night-cloak": {
+    "hash": "dc912ecc0797fb798d586cf850b566990fc9424ca5ea331c0229949d2fa51b9c",
+    "triangles": 672,
+    "meshes": 3
+  },
+  "mouse:true:beret": {
+    "hash": "8f338a44af00c6993f5c381640a84b4e6a5db9d6193a1c710f32e9ef4eabc4ef",
+    "triangles": 608,
+    "meshes": 4
+  },
+  "mouse:true:safari": {
+    "hash": "4420f999246a2918b6f070c131d000be409bde86344038ad12ce42e676766189",
+    "triangles": 644,
+    "meshes": 4
+  },
+  "mouse:true:knit": {
+    "hash": "31a0fc5c342c1b6a8c9262521cca62151f24bb155b4abaa5be4a30e00aec49ab",
+    "triangles": 1008,
+    "meshes": 4
+  },
+  "mouse:true:party": {
+    "hash": "0f45d5fd73d2c20396739f794faceafc87e0ff1fee88f7790ad62e684ae89510",
+    "triangles": 1404,
+    "meshes": 5
+  },
+  "mouse:true:roundpack": {
+    "hash": "83f4990e3cd3de227c3e884c514503e5b793708cc7c13bd080fb895c61cb44d5",
+    "triangles": 612,
+    "meshes": 4
+  },
+  "mouse:true:mailbox": {
+    "hash": "d980c4e1d7684a03d6b74769111d4d88c494702d0266a506e7e6de29080ef147",
+    "triangles": 432,
+    "meshes": 4
+  },
+  "mouse:true:woven": {
+    "hash": "1db3136724b48da08d23c91ff6f65d871801b553255ac7fd9015370a9266cb83",
+    "triangles": 456,
+    "meshes": 3
+  },
+  "mouse:true:expedition": {
+    "hash": "29f3bb7eecf1aec3fe9e22d686d51147136b7c055724ee1a9bc844f8787b7e44",
+    "triangles": 816,
+    "meshes": 5
+  },
+  "squirrel:false:trail-vest": {
+    "hash": "f930ddac265e18d726e9b4a5616b6790ae31ba8a85ef6a8b05c41eb8d368bc37",
+    "triangles": 3992,
+    "meshes": 5
+  },
+  "squirrel:false:festival-jacket": {
+    "hash": "6499fdcc3af210bf29ee4ad573b0f26f19b49aed29d93246c4de9adf958ad129",
+    "triangles": 4204,
+    "meshes": 4
+  },
+  "squirrel:false:rain-poncho": {
+    "hash": "3523d012c7758887c37f10ca3ebd979bd62c212552f244aa1c5ca8d5dcc1db3e",
+    "triangles": 2220,
+    "meshes": 4
+  },
+  "squirrel:false:night-cloak": {
+    "hash": "1a32caf9dca417e2ec88a5602e8ad50e1a8ecc8228ec6b21359d71c005af02e5",
+    "triangles": 2220,
+    "meshes": 3
+  },
+  "squirrel:false:beret": {
+    "hash": "9cd494dee77b84d1a1b397d951e4313f4dc478d957b1729ec5038b9f01175671",
+    "triangles": 2064,
+    "meshes": 4
+  },
+  "squirrel:false:safari": {
+    "hash": "e9e929c26ae199161fead5e2517c96c56c049c6cee29c931170880fedf2ff041",
+    "triangles": 2084,
+    "meshes": 4
+  },
+  "squirrel:false:knit": {
+    "hash": "51f9c8db0ac5e935b98700ffb9931636b083ef75c8bd315e8053b5f09caf1101",
+    "triangles": 5076,
+    "meshes": 4
+  },
+  "squirrel:false:party": {
+    "hash": "b4ac7426e0705ff4414236a1f33ab1294a38d497e3e591d131ddce6fd4260b64",
+    "triangles": 4692,
+    "meshes": 5
+  },
+  "squirrel:false:roundpack": {
+    "hash": "3c111a362991cdbe4781ff1cd25ffba5c3cba9c9cdd035a3a8c4c8e1dab21b65",
+    "triangles": 2016,
+    "meshes": 4
+  },
+  "squirrel:false:mailbox": {
+    "hash": "472ff74d7c5b0a15d043d44aa40c23141b718caf487e453ae0bf5c92ceb78236",
+    "triangles": 1200,
+    "meshes": 4
+  },
+  "squirrel:false:woven": {
+    "hash": "09cab14aa53e8c712f089c8d013f0d477aa6b05f113d04a9fb2cef0d7b3ae1e3",
+    "triangles": 1692,
+    "meshes": 3
+  },
+  "squirrel:false:expedition": {
+    "hash": "741ea71e5a8a90c14352bd971a65fdcb8f40dbbf06686ef37ba709b8d222d9ab",
+    "triangles": 2424,
+    "meshes": 5
+  },
+  "squirrel:true:trail-vest": {
+    "hash": "0b199da4c398e22a8663f8baf67733eb6c7c2bc091f16891dc46ed6e2b2ab814",
+    "triangles": 1272,
+    "meshes": 5
+  },
+  "squirrel:true:festival-jacket": {
+    "hash": "454dc5b4eb497202658ab1ac8cab8e958a4972d4fd87f7267b7f695e4f2b609b",
+    "triangles": 1224,
+    "meshes": 4
+  },
+  "squirrel:true:rain-poncho": {
+    "hash": "02f052f13a45b9ee3a035bb7b91dc4c853d026f639cf1a4bbb7c82f61aaf9d3c",
+    "triangles": 672,
+    "meshes": 4
+  },
+  "squirrel:true:night-cloak": {
+    "hash": "72e79042855ba76a8db5633e7bb4f5d327a60fd98e8eb6b580032a7661a9d2d1",
+    "triangles": 672,
+    "meshes": 3
+  },
+  "squirrel:true:beret": {
+    "hash": "8f338a44af00c6993f5c381640a84b4e6a5db9d6193a1c710f32e9ef4eabc4ef",
+    "triangles": 608,
+    "meshes": 4
+  },
+  "squirrel:true:safari": {
+    "hash": "4420f999246a2918b6f070c131d000be409bde86344038ad12ce42e676766189",
+    "triangles": 644,
+    "meshes": 4
+  },
+  "squirrel:true:knit": {
+    "hash": "31a0fc5c342c1b6a8c9262521cca62151f24bb155b4abaa5be4a30e00aec49ab",
+    "triangles": 1008,
+    "meshes": 4
+  },
+  "squirrel:true:party": {
+    "hash": "0f45d5fd73d2c20396739f794faceafc87e0ff1fee88f7790ad62e684ae89510",
+    "triangles": 1404,
+    "meshes": 5
+  },
+  "squirrel:true:roundpack": {
+    "hash": "83f4990e3cd3de227c3e884c514503e5b793708cc7c13bd080fb895c61cb44d5",
+    "triangles": 612,
+    "meshes": 4
+  },
+  "squirrel:true:mailbox": {
+    "hash": "d980c4e1d7684a03d6b74769111d4d88c494702d0266a506e7e6de29080ef147",
+    "triangles": 432,
+    "meshes": 4
+  },
+  "squirrel:true:woven": {
+    "hash": "1db3136724b48da08d23c91ff6f65d871801b553255ac7fd9015370a9266cb83",
+    "triangles": 456,
+    "meshes": 3
+  },
+  "squirrel:true:expedition": {
+    "hash": "29f3bb7eecf1aec3fe9e22d686d51147136b7c055724ee1a9bc844f8787b7e44",
+    "triangles": 816,
+    "meshes": 5
+  },
+  "rabbit:false:trail-vest": {
+    "hash": "57a9abf11771a51e55a40bd6f62cfb18c92042f26d3c2d35271e1df99413ba05",
+    "triangles": 3992,
+    "meshes": 5
+  },
+  "rabbit:false:festival-jacket": {
+    "hash": "ab9ddad40454f33a83908c26fd7aaae83fcfadb1a0f45480491c80e7eed762a2",
+    "triangles": 4204,
+    "meshes": 4
+  },
+  "rabbit:false:rain-poncho": {
+    "hash": "d3428cdb48dd0ca7c7694ddc6b4943bf6b0ba8894ae56fe31c533092342fe335",
+    "triangles": 2220,
+    "meshes": 4
+  },
+  "rabbit:false:night-cloak": {
+    "hash": "882c549fbaac328c02a47b1a2c6cee569311dc3012fa0a23aca76ee74f54ed1c",
+    "triangles": 2220,
+    "meshes": 3
+  },
+  "rabbit:false:beret": {
+    "hash": "f1f61fd52c55e0b82c57878770a0c5ad9c6d209ec3c9efb8a9144b57bd899c28",
+    "triangles": 2064,
+    "meshes": 4
+  },
+  "rabbit:false:safari": {
+    "hash": "66f1c50eeaeefd99181d1bf642d36904074fb6ddc9421bdf89e45c9cf9f77295",
+    "triangles": 2084,
+    "meshes": 4
+  },
+  "rabbit:false:knit": {
+    "hash": "8744336def27b9daceae43b8bc93d24b18f97f2b8496033e012adf3bb8781b75",
+    "triangles": 5076,
+    "meshes": 4
+  },
+  "rabbit:false:party": {
+    "hash": "b1389482aab5f6718885d6dfa1cdbe62f8860668935aa1f1838fd1d200a669e8",
+    "triangles": 4692,
+    "meshes": 5
+  },
+  "rabbit:false:roundpack": {
+    "hash": "3c111a362991cdbe4781ff1cd25ffba5c3cba9c9cdd035a3a8c4c8e1dab21b65",
+    "triangles": 2016,
+    "meshes": 4
+  },
+  "rabbit:false:mailbox": {
+    "hash": "472ff74d7c5b0a15d043d44aa40c23141b718caf487e453ae0bf5c92ceb78236",
+    "triangles": 1200,
+    "meshes": 4
+  },
+  "rabbit:false:woven": {
+    "hash": "09cab14aa53e8c712f089c8d013f0d477aa6b05f113d04a9fb2cef0d7b3ae1e3",
+    "triangles": 1692,
+    "meshes": 3
+  },
+  "rabbit:false:expedition": {
+    "hash": "741ea71e5a8a90c14352bd971a65fdcb8f40dbbf06686ef37ba709b8d222d9ab",
+    "triangles": 2424,
+    "meshes": 5
+  },
+  "rabbit:true:trail-vest": {
+    "hash": "2ad88ca7ba1145ccd6f144a7886969e5a4fec348f3366e48ef0de88e887c18bd",
+    "triangles": 1272,
+    "meshes": 5
+  },
+  "rabbit:true:festival-jacket": {
+    "hash": "7e4bfc411a04bcd20d551a88548c1cd7e3ee7ab6dfa57e3e85aba6e787d6a185",
+    "triangles": 1224,
+    "meshes": 4
+  },
+  "rabbit:true:rain-poncho": {
+    "hash": "773b8cf4f979b760405cdda098d19899b5bbfbf7acdf5e1c33e6489e3b331848",
+    "triangles": 672,
+    "meshes": 4
+  },
+  "rabbit:true:night-cloak": {
+    "hash": "4565212ec6daf97b9f4bdfc61099f4e6b6d1fb1124a3ba431dcdffdab96d27ee",
+    "triangles": 672,
+    "meshes": 3
+  },
+  "rabbit:true:beret": {
+    "hash": "e2ef8002956f1397c19202cf9463b390aa50298aa087a3b27f132c9c41ca8519",
+    "triangles": 608,
+    "meshes": 4
+  },
+  "rabbit:true:safari": {
+    "hash": "c0b1061cb9d9882a9c00a39479487fdfbc03a178efff1a5d23701a936482a4e9",
+    "triangles": 644,
+    "meshes": 4
+  },
+  "rabbit:true:knit": {
+    "hash": "e40b9f0d91787473499597ddb3368f915a71c984b55b72cd8ff8fb773266ac53",
+    "triangles": 1008,
+    "meshes": 4
+  },
+  "rabbit:true:party": {
+    "hash": "804dbd7239fe422e4efc4cd9e4cf1ee0b258117a111a4188e69fa37bf1a6808c",
+    "triangles": 1404,
+    "meshes": 5
+  },
+  "rabbit:true:roundpack": {
+    "hash": "83f4990e3cd3de227c3e884c514503e5b793708cc7c13bd080fb895c61cb44d5",
+    "triangles": 612,
+    "meshes": 4
+  },
+  "rabbit:true:mailbox": {
+    "hash": "d980c4e1d7684a03d6b74769111d4d88c494702d0266a506e7e6de29080ef147",
+    "triangles": 432,
+    "meshes": 4
+  },
+  "rabbit:true:woven": {
+    "hash": "1db3136724b48da08d23c91ff6f65d871801b553255ac7fd9015370a9266cb83",
+    "triangles": 456,
+    "meshes": 3
+  },
+  "rabbit:true:expedition": {
+    "hash": "29f3bb7eecf1aec3fe9e22d686d51147136b7c055724ee1a9bc844f8787b7e44",
+    "triangles": 816,
+    "meshes": 5
+  },
+  "hamster:false:trail-vest": {
+    "hash": "1df15633e3da8a98f62c69b6a9ac2a5e9a5bfd395efb748b42bcef5bc84b1527",
+    "triangles": 3992,
+    "meshes": 5
+  },
+  "hamster:false:festival-jacket": {
+    "hash": "98998d797ad65735291bd337d2139e4105b652c7f6f9ce8833512097fd24e506",
+    "triangles": 4204,
+    "meshes": 4
+  },
+  "hamster:false:rain-poncho": {
+    "hash": "3bd857295c1337c139204d9ffc9de5ab800004bfbab5b57041bab8194fff7abe",
+    "triangles": 2220,
+    "meshes": 4
+  },
+  "hamster:false:night-cloak": {
+    "hash": "767b04a933a20822376a100ffbd15d7281e1fcc9d5c91e65546a8dc35968d104",
+    "triangles": 2220,
+    "meshes": 3
+  },
+  "hamster:false:beret": {
+    "hash": "9cd494dee77b84d1a1b397d951e4313f4dc478d957b1729ec5038b9f01175671",
+    "triangles": 2064,
+    "meshes": 4
+  },
+  "hamster:false:safari": {
+    "hash": "e9e929c26ae199161fead5e2517c96c56c049c6cee29c931170880fedf2ff041",
+    "triangles": 2084,
+    "meshes": 4
+  },
+  "hamster:false:knit": {
+    "hash": "51f9c8db0ac5e935b98700ffb9931636b083ef75c8bd315e8053b5f09caf1101",
+    "triangles": 5076,
+    "meshes": 4
+  },
+  "hamster:false:party": {
+    "hash": "b4ac7426e0705ff4414236a1f33ab1294a38d497e3e591d131ddce6fd4260b64",
+    "triangles": 4692,
+    "meshes": 5
+  },
+  "hamster:false:roundpack": {
+    "hash": "3c111a362991cdbe4781ff1cd25ffba5c3cba9c9cdd035a3a8c4c8e1dab21b65",
+    "triangles": 2016,
+    "meshes": 4
+  },
+  "hamster:false:mailbox": {
+    "hash": "472ff74d7c5b0a15d043d44aa40c23141b718caf487e453ae0bf5c92ceb78236",
+    "triangles": 1200,
+    "meshes": 4
+  },
+  "hamster:false:woven": {
+    "hash": "09cab14aa53e8c712f089c8d013f0d477aa6b05f113d04a9fb2cef0d7b3ae1e3",
+    "triangles": 1692,
+    "meshes": 3
+  },
+  "hamster:false:expedition": {
+    "hash": "741ea71e5a8a90c14352bd971a65fdcb8f40dbbf06686ef37ba709b8d222d9ab",
+    "triangles": 2424,
+    "meshes": 5
+  },
+  "hamster:true:trail-vest": {
+    "hash": "85da98a8b3f0f9cf015bf7e3fadcaafd7c53a768f4410738648e7a059a121577",
+    "triangles": 1272,
+    "meshes": 5
+  },
+  "hamster:true:festival-jacket": {
+    "hash": "db02bace52e9f2a8010f3f7aa3b2909b0d4a0e8e1dc023390b73798b73115e9d",
+    "triangles": 1224,
+    "meshes": 4
+  },
+  "hamster:true:rain-poncho": {
+    "hash": "7a568183b05bbba83f96483eed88ec55a0b94139d565ddea33e262ae5b369208",
+    "triangles": 672,
+    "meshes": 4
+  },
+  "hamster:true:night-cloak": {
+    "hash": "3670a04f41951faf75dc9014dcb1a90c0f7fd017ddfc680da3f5894f895aa322",
+    "triangles": 672,
+    "meshes": 3
+  },
+  "hamster:true:beret": {
+    "hash": "8f338a44af00c6993f5c381640a84b4e6a5db9d6193a1c710f32e9ef4eabc4ef",
+    "triangles": 608,
+    "meshes": 4
+  },
+  "hamster:true:safari": {
+    "hash": "4420f999246a2918b6f070c131d000be409bde86344038ad12ce42e676766189",
+    "triangles": 644,
+    "meshes": 4
+  },
+  "hamster:true:knit": {
+    "hash": "31a0fc5c342c1b6a8c9262521cca62151f24bb155b4abaa5be4a30e00aec49ab",
+    "triangles": 1008,
+    "meshes": 4
+  },
+  "hamster:true:party": {
+    "hash": "0f45d5fd73d2c20396739f794faceafc87e0ff1fee88f7790ad62e684ae89510",
+    "triangles": 1404,
+    "meshes": 5
+  },
+  "hamster:true:roundpack": {
+    "hash": "83f4990e3cd3de227c3e884c514503e5b793708cc7c13bd080fb895c61cb44d5",
+    "triangles": 612,
+    "meshes": 4
+  },
+  "hamster:true:mailbox": {
+    "hash": "d980c4e1d7684a03d6b74769111d4d88c494702d0266a506e7e6de29080ef147",
+    "triangles": 432,
+    "meshes": 4
+  },
+  "hamster:true:woven": {
+    "hash": "1db3136724b48da08d23c91ff6f65d871801b553255ac7fd9015370a9266cb83",
+    "triangles": 456,
+    "meshes": 3
+  },
+  "hamster:true:expedition": {
+    "hash": "29f3bb7eecf1aec3fe9e22d686d51147136b7c055724ee1a9bc844f8787b7e44",
+    "triangles": 816,
+    "meshes": 5
+  }
+}

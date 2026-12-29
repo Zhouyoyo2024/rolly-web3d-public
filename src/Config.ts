@@ -1,0 +1,57 @@
+export const C = {
+  dt: 1 / 60,
+  g: 9.81,
+  r: 0.72,
+  width: 0.58,
+  mass: 3.5,
+  max: 5,
+  drive: 3,
+  drag: 0.55,
+  chargeDrag: 0.1,
+  airDrag: 0.05,
+  brake: 4.5,
+  turn: 18,
+  steer: 0.95,
+  idle: 1.15,
+  yawAccel: 3.2,
+  grip: 3,
+  warn: 40,
+  fail: 46,
+  hold: 15,
+  k: 2.75,
+  wn: 8,
+  zeta: 0.9,
+  full: 69,
+  pose: 11,
+  grab: 4,
+  minJump: 2.8,
+  maxJump: 6,
+  grace: 6,
+  death: -4.5,
+  band: 6.8,
+};
+export type Box = [
+  string,
+  number,
+  number,
+  number,
+  number,
+  number,
+  number,
+  number?,
+  number?, // yaw (physical and visual deck rotation)
+];
+export const course: Box[] = [
+  ["A", 0, 3, 9, 18, 0, 0.45],
+  ["block", -2.7, 3.85, 1.8, 0.7, 0.4, 0.4],
+  ["block", 2.7, 6.275, 1.8, 0.55, 0.32, 0.32],
+  ["ramp", -2.9, 8, 1.8, 2.03, 0.175, 0.2, -Math.atan(0.175)],
+  ["B", 0, 19.9, 9, 12.2, 0, 0.45],
+  ["C", 0, 28.5, 3, 5, 0, 0.45],
+  ["D", 0, 35.5, 7, 9, 0, 0.45],
+  ["save", 0, 16, 5, 1.2, 2, 2],
+  ["end", 0, 37, 7, 1, 2, 2],
+];
+export const clamp = (v: number, m = 1) => Math.max(-m, Math.min(m, v));
+
+export function containsDeck(box:Box,px:number,pz:number,margin=0){const [,x,z,w,d,,,,yaw=0]=box,dx=px-x,dz=pz-z,c=Math.cos(yaw),sn=Math.sin(yaw);return Math.abs(dx*c-dz*sn)<=w/2+margin&&Math.abs(dx*sn+dz*c)<=d/2+margin}

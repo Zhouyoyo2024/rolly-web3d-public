@@ -1,0 +1,37 @@
+.roll-adv-lobby[hidden],.roll-adv-hud[hidden],.roll-adv-result[hidden],.roll-adv-pill[hidden],.roll-adv-awards[hidden]{display:none!important}
+.roll-adv-lobby{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:9px;color:#335649;width:100%;font:650 12px/1.45 system-ui,sans-serif;flex:none}
+.roll-adv-card,.roll-adv-closet{padding:11px 13px;background:#fff8e6;border:1px solid #cdbb96;border-radius:9px;min-width:0;box-shadow:0 2px 0 #c9b48d55}
+.roll-adv-title{font:750 13px/1.4 system-ui,sans-serif;color:#315e51;letter-spacing:.025em;margin-bottom:8px}
+.roll-adv-stats{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.4fr);gap:5px;margin-bottom:7px}
+.roll-adv-stat{display:flex;flex-direction:column;gap:2px;padding:6px 7px;background:#eee7d0;border-radius:5px;min-width:0}
+.roll-adv-stat small{font-size:10px;color:#766b50}.roll-adv-stat strong{font:700 clamp(12px,1.2vw,16px)/1.35 Georgia,serif;color:#225950;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.roll-adv-toggle{display:flex;gap:5px;align-items:center;font-size:11px;cursor:pointer}.roll-adv-toggle input{accent-color:#337a65}.roll-adv-note{font:550 10.5px/1.45 system-ui;color:#6b735e;margin:4px 0 0}.roll-adv-collect{font-weight:780;color:#a26b38;margin:6px 0}
+.roll-adv-closet{grid-column:1/-1}.roll-adv-closet summary{cursor:pointer;margin-bottom:0}.roll-adv-closet[open] summary{margin-bottom:10px}
+.roll-adv-closet-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}.roll-adv-choice{display:flex;flex-direction:column;gap:3px;min-width:0;font-size:11px}
+.roll-adv-choice select{font:650 12px system-ui;color:#315a4b;background:#f9efd6;border:1px solid #bfa47d;border-radius:6px;min-width:0;padding:7px;max-width:100%}
+.roll-adv-choice option:disabled{color:#9e9584}.roll-adv-save{grid-column:1/-1;color:#9c4b39;font-size:11px;margin:0}.roll-adv-save:empty{display:none}
+.roll-adv-hud{position:fixed;pointer-events:none;z-index:5;left:2.4%;top:calc(3% + 86px);display:flex;flex-wrap:wrap;gap:4px;align-items:center;max-width:min(390px,92vw);padding:5px 7px;background:#28483ee8;color:#fff1c9;border:1px solid #e8f3e050;border-radius:7px;box-shadow:0 2px 7px #2f3a3822;font:650 10.5px/1.4 system-ui;contain:layout paint style;font-variant-numeric:tabular-nums}
+.roll-adv-pill{padding:2px 4px;border-radius:4px;border:1px solid #eef4d92b;color:#f4dfad;white-space:nowrap}.roll-adv-pill[data-state=active]{color:#c3f3d4;background:#3d765e85}.roll-adv-pill[data-state=spent]{background:#73574c;color:#f9d6bd}.roll-adv-pill[data-state=waiting]{color:#f6c670}
+.roll-adv-result{margin:6px 0 0;padding:7px 10px;border-radius:6px;background:#ece7cb;color:#2c5c4b;border:1px solid #cbba86;font:650 11px/1.45 system-ui;white-space:pre-line}.roll-adv-result p{margin:3px 0}.roll-adv-awards{color:#a2622f;font-weight:750}
+@media(max-width:720px){.roll-adv-lobby{grid-template-columns:1fr}.roll-adv-closet-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.roll-adv-hud{max-width:90vw;font-size:9px}}
+/* V10 collection journal. One actual renderer moves between the stage and fitting view. */
+.wardrobe-layout{display:grid;grid-template-columns:minmax(208px,.75fr) minmax(0,1.25fr);gap:12px;align-items:start}
+.wardrobe-preview-area{min-width:0;position:sticky;top:9px;border-radius:9px;overflow:hidden;background:#e6dcc0;padding:8px;border:1px solid #c6b493}
+.wardrobe-kicker{font:750 12px/1.4 system-ui;margin:2px 3px 7px;color:#506957}
+.wardrobe-preview{position:relative;height:310px;background:#afbea5;min-width:0;border-radius:6px;overflow:hidden}
+.wardrobe-preview canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:auto}
+.wardrobe-rotate{display:flex;gap:5px;margin:7px 0;justify-content:center}
+.wardrobe-button,.wardrobe-filter{border:1px solid #b6a585;border-radius:5px;background:#fff6df;color:#3b6354;font:650 11px/1.25 system-ui;padding:7px 7px;cursor:pointer}
+.wardrobe-options{min-width:0}.wardrobe-count{margin:2px 0 7px;font-weight:800;color:#2e6a55}
+.wardrobe-filters{display:flex;gap:6px;align-items:center;margin:0 0 8px}
+.wardrobe-search{min-width:0;flex:1;background:#fffdf3;border:1px solid #bfa47d;border-radius:5px;padding:8px;color:#315a4b;font:600 12px system-ui}
+.wardrobe-tiles{display:grid;gap:8px;max-height:430px;overflow:auto;padding-right:4px;scrollbar-width:thin}
+.wardrobe-category h4{margin:2px 0 5px;font:750 12px system-ui;color:#496a59}
+.wardrobe-category-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.wardrobe-tile{display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:7px 6px;min-width:0;text-align:left;border:1px solid #c6b491;border-radius:6px;background:#f7eed7;color:#3e6858;cursor:pointer}
+.wardrobe-tile strong{font:700 11px/1.3 system-ui;overflow-wrap:anywhere}.wardrobe-tile small{font:550 9.5px/1.3 system-ui;color:#796d54}
+.wardrobe-tile.selected{border:2px solid #46896e;padding:6px 5px;background:#deebd4}.wardrobe-tile:disabled{opacity:.61;cursor:not-allowed}
+.wardrobe-mark{display:grid;place-items:center;border-radius:5px;background:linear-gradient(145deg,#ecdfc5,var(--swatch));color:#416556;width:25px;height:25px;font-size:16px}
+.wardrobe-quick{margin-top:12px}.wardrobe-quick h4{margin:0;font-size:11px;color:#587260;padding:5px 0}
+body.wardrobe-preview-active #previewFrame::after{content:"当前在旅行衣橱 · 关闭衣橱可返回关卡总览";display:grid;place-items:center;position:absolute;inset:0;text-align:center;font:650 12px system-ui;color:#355d4e;background:#e1dec5}
+@media(max-width:720px){.wardrobe-layout{grid-template-columns:1fr}.wardrobe-preview-area{position:static}.wardrobe-preview{height:240px}.wardrobe-tiles{max-height:355px}.wardrobe-category-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}

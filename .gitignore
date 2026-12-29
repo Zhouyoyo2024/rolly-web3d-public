@@ -1,0 +1,9 @@
+node_modules
+dist
+test-results
+playwright-report
+Rolly.html
+
+# Generated QA output; retain deterministic campaign input fixtures.
+evidence/*
+!evidence/campaign-*.json
